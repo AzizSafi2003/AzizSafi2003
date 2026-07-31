@@ -55,6 +55,7 @@ I focus on:
 | | | ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) | ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white) |
 
 </div>
+
 ---
 
 ### ⚙️ DevOps & Tools
@@ -69,6 +70,7 @@ I focus on:
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 </div>
+
 ---
 
 ## 📈 Contribution Overview
