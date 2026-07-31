@@ -33,47 +33,42 @@ I focus on:
 ## 🛠️ Tech Stack
 
 ### 💻 Frontend
+<div align="center">
 
-![HTML](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript)
-![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=for-the-badge&logo=next.js)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0f172a?style=for-the-badge&logo=tailwind-css)
-![Three.js](https://img.shields.io/badge/Three.js-0f172a?style=for-the-badge&logo=three.js)
-![GSAP](https://img.shields.io/badge/GSAP-0f172a?style=for-the-badge)
+| Core | Frameworks | Styling | 3D & Animation |
+|:---:|:---:|:---:|:---:|
+| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) | ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) | ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white) |
+| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) | ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white) | ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white) |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![Shadcn](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white) | ![Framer](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) |
 
----
-
-### 🧠 Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express-0f172a?style=for-the-badge&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-0f172a?style=for-the-badge&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql)
+</div>
 
 ---
 
-### 🧠 Modern Backend / Infra
+### 🧠 Backend & Database
+<div align="center">
 
-![Convex](https://img.shields.io/badge/Convex-0f172a?style=for-the-badge)
-![Inngest](https://img.shields.io/badge/Inngest-0f172a?style=for-the-badge)
-![Vapi](https://img.shields.io/badge/Vapi-0f172a?style=for-the-badge)
-![Firecrawl](https://img.shields.io/badge/Firecrawl-0f172a?style=for-the-badge)
-![Sentry](https://img.shields.io/badge/Sentry-0f172a?style=for-the-badge&logo=sentry)
-![CodeRabbit](https://img.shields.io/badge/CodeRabbit-0f172a?style=for-the-badge)
-![Clerk](https://img.shields.io/badge/Clerk-0f172a?style=for-the-badge)
+| Runtime | Frameworks | Databases | Modern Infra |
+|:---:|:---:|:---:|:---:|
+| ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) | ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) | ![Convex](https://img.shields.io/badge/Convex-F02E65?style=flat-square&logo=convex&logoColor=white) |
+| ![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white) | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | ![Inngest](https://img.shields.io/badge/Inngest-4533E5?style=flat-square&logo=inngest&logoColor=white) |
+| | | ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) | ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white) |
 
+</div>
 ---
 
-### ⚙️ Tools
+### ⚙️ DevOps & Tools
+<div align="center">
 
-![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git)
-![Docker](https://img.shields.io/badge/Docker-0f172a?style=for-the-badge&logo=docker)
-![Linux](https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&logo=linux)
-![Figma](https://img.shields.io/badge/Figma-0f172a?style=for-the-badge&logo=figma)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
+</div>
 ---
 
 ## 📈 Contribution Overview
@@ -95,6 +90,13 @@ I focus on:
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AzizSafi2003&theme=tokyonight" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AzizSafi2003&theme=tokyonight" />
 </p>
+
+---
+
+## Contribution Graph
+
+<!-- Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AzizSafi2003&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38bdf8&line=38bdf8&point=c9d1d9" width="100%" />
 
 ---
 
