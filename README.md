@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=0f172a" /></a>
+  <a href="https://aziz-portfolio-sandy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=0f172a" /></a>
   <a href="https://www.linkedin.com/in/abdul-aziz-safi-178172364"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:aziz20031110@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=AzizSafi2003&style=for-the-badge&color=1e3a8a&label=PROFILE+VIEWS" />
