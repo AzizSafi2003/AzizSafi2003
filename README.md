@@ -75,10 +75,6 @@
   <img src="https://streak-stats.demolab.com?user=AzizSafi2003&hide_border=true&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1e3a8a" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AzizSafi2003&hide_border=true&bg_color=0f172a&color=c9d1d9&line=38bdf8&point=ffffff&area=true&area_color=1e3a8a&radius=12" />
-</p>
-
 <!-- ===== SNAKE ===== -->
 <p align="center">
   <picture>
