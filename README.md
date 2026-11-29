@@ -1,157 +1,94 @@
-# 👋 Hi, I'm **Abdul Aziz Safi**
-
-### 🚀 Full-Stack Developer | 🌍 From Afghanistan 🇦🇫
-
+<!-- ===== HEADER ===== -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Full-Stack+Developer;Creative+UI%2FUX+Engineer;Next.js+%7C+React+%7C+Node.js;Luxury+UI%2FUX+Designer;Building+World-Class+Web+Experiences;Turning+Ideas+into+Reality" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=230&section=header&text=Abdul%20Aziz%20Safi&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Creative%20Engineer%20%E2%80%A2%20Afghanistan%20%F0%9F%87%A6%F0%9F%87%AB&descSize=18&descAlignY=56&animation=fadeIn" alt="Abdul Aziz Safi" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=180&section=header&text=Welcome%20to%20My%20GitHub&fontSize=40&fontColor=ffffff&animation=fadeIn" />
-</p>
-
----
-
-## 🧠 About Me
-
-I’m a passionate **Full-Stack Developer** who loves building:
-
-* 🌐 Modern, responsive web applications  
-* 🎨 Visually stunning UI/UX designs  
-* ⚡ High-performance systems  
-* 🧩 Clean architectures  
-* 🎮 Interactive digital experiences  
-
-I focus on:
-
-> **Creativity + Performance + Luxury Design + Engineering Excellence**
-
-> *"Code is not just logic — it’s art, structure, and imagination combined."* ✨
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Frontend
-<div align="center">
-
-| Core | Frameworks | Styling | 3D & Animation |
-|:---:|:---:|:---:|:---:|
-| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) | ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) | ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white) |
-| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) | ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white) | ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white) |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![Shadcn](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white) | ![Framer](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) |
-
-</div>
-
----
-
-### 🧠 Backend & Database
-<div align="center">
-
-| Runtime | Frameworks | Databases | Modern Infra |
-|:---:|:---:|:---:|:---:|
-| ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) | ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) | ![Convex](https://img.shields.io/badge/Convex-F02E65?style=flat-square&logo=convex&logoColor=white) |
-| ![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white) | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | ![Inngest](https://img.shields.io/badge/Inngest-4533E5?style=flat-square&logo=inngest&logoColor=white) |
-| | | ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) | ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white) |
-
-</div>
-
----
-
-### ⚙️ DevOps & Tools
-<div align="center">
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-</div>
-
----
-
-## 📈 Contribution Overview
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AzizSafi2003&theme=tokyonight" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Next.js+%E2%80%A2+React+%E2%80%A2+Node.js;Motion+%26+3D+Web+Experiences;Turning+Ideas+into+Reality" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AzizSafi2003&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AzizSafi2003&theme=tokyonight&utcOffset=5" />
+  <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=0f172a" /></a>
+  <a href="https://www.linkedin.com/in/abdul-aziz-safi-178172364"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:aziz20031110@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AzizSafi2003&style=for-the-badge&color=1e3a8a&label=PROFILE+VIEWS" />
 </p>
 
----
+<!-- ===== ABOUT ===== -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:38bdf8&height=2" width="100%" />
 
-## 🧩 Skill Visualization
+<img align="right" width="380" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Coding" />
 
+### 🧠 About Me
+
+- 🌐 Modern, responsive web applications
+- 🎨 Visually striking UI/UX
+- ⚡ High-performance systems
+- 🧩 Clean architecture
+- 🎮 Interactive 3D & motion experiences
+
+> *"Code is not just logic — it's art, structure, and imagination combined."* ✨
+
+<br clear="right" />
+
+<!-- ===== STACK ===== -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:38bdf8&height=2" width="100%" />
+
+<h3 align="center">🛠️ Tech Stack</h3>
+
+<p align="center"><b>Frontend</b></p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AzizSafi2003&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AzizSafi2003&theme=tokyonight" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,threejs&theme=dark" />
 </p>
 
----
-
-## Contribution Graph
-
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AzizSafi2003&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38bdf8&line=38bdf8&point=c9d1d9" width="100%" />
-
----
-
-## 🚀 Project Style
-
-✨ High-end animations  
-✨ Luxury UI/UX  
-✨ Dark/Light modes  
-✨ 3D interactions  
-✨ Creative preloaders  
-✨ Smooth transitions  
-✨ Performance optimized  
-✨ Premium visuals  
-
----
-
-## 🌍 Vision
-
-I aim to build:
-
-* 🌐 World-class platforms  
-* 🧠 Intelligent systems  
-* 🎮 Interactive experiences  
-* 🚀 Global-standard digital products  
-
----
-
-## 🤝 Connect With Me
-
+<p align="center"><b>Backend & Database</b></p>
 <p align="center">
-  <a href="https://github.com/AzizSafi2003">
-    <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/abdul-aziz-safi-178172364">
-    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:aziz20031110@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=nodejs,bun,express,nestjs,mongodb,postgres,redis&theme=dark" />
 </p>
 
----
-
-## 🧬 Quote
-
-> “Great developers don’t just write code — they engineer experiences.”
-
----
-
+<p align="center"><b>DevOps & Tools</b></p>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,100:0f172a&height=160&section=footer" />
+  <img src="https://skillicons.dev/icons?i=git,docker,linux,vercel,figma,postman&theme=dark" />
 </p>
 
 <p align="center">
-  <b>⚡ Built with passion by Abdul Aziz Safi</b>
+  <img src="https://img.shields.io/badge/GSAP-0f172a?style=for-the-badge&logo=greensock&logoColor=88CE02" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0f172a?style=for-the-badge&logo=framer&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-0f172a?style=for-the-badge&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Convex-0f172a?style=for-the-badge&logo=convex&logoColor=F02E65" />
+  <img src="https://img.shields.io/badge/Clerk-0f172a?style=for-the-badge&logo=clerk&logoColor=6C47FF" />
+  <img src="https://img.shields.io/badge/Inngest-0f172a?style=for-the-badge&logo=inngest&logoColor=818CF8" />
+  <img src="https://img.shields.io/badge/Sentry-0f172a?style=for-the-badge&logo=sentry&logoColor=white" />
+</p>
+
+<!-- ===== STATS ===== -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:38bdf8&height=2" width="100%" />
+
+<h3 align="center">📈 GitHub Stats</h3>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AzizSafi2003&show_icons=true&hide_border=true&rank_icon=github&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&ring_color=38bdf8" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzizSafi2003&layout=compact&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=c9d1d9&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AzizSafi2003&hide_border=true&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1e3a8a" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AzizSafi2003&hide_border=true&bg_color=0f172a&color=c9d1d9&line=38bdf8&point=ffffff&area=true&area_color=1e3a8a&radius=12" />
+</p>
+
+<!-- ===== SNAKE ===== -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzizSafi2003/AzizSafi2003/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AzizSafi2003/AzizSafi2003/output/snake-light.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/AzizSafi2003/AzizSafi2003/output/snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<!-- ===== FOOTER ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e3a8a,100:0f172a&height=150&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=70" width="100%" />
 </p>
